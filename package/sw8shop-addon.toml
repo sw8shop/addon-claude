@@ -1,0 +1,41 @@
+manifest_version = 18
+id = "claude"
+name = "Claude Code"
+version = "0.1.27"
+description = "Runs Claude Code as an agent and plans new projects"
+
+[agent]
+command = ["bin/sw8shop-claude"]
+plan = true
+chat = "alone"
+history = true
+update = true
+read = true
+compact = true
+compact_text = true
+auto_compact = true
+clone = true
+send_now = true
+search = true
+usage = true
+
+[setup]
+title = "Claude Code account"
+command = ["bin/sw8shop-claude", "setup"]
+
+[[agent.controls]]
+id = "sign_in"
+title = "Sign in"
+setup = true
+
+[[agent.controls]]
+id = "first_run"
+title = "Open Claude's first-time setup"
+
+[[agent.controls]]
+id = "remote_on"
+title = "Turn on Remote Control"
+
+[[agent.controls]]
+id = "remote_off"
+title = "Turn off Remote Control"
